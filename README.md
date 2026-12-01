@@ -4,10 +4,10 @@
 
 > Repositorio vitrina. El servidor real es privado; aquí hay capturas, la arquitectura y fragmentos
 > seleccionados. Las llaves viven en un `config.php` que nunca se sube (ver `codigo/config.ejemplo.php`).
+> Las capturas de los paneles usan datos de ejemplo: los negocios, clientes y cifras son inventados.
 
 <p>
   <img src="capturas/billetera.png" width="260" alt="Billetera GAIA: entrar con celular y PIN">
-  <img src="capturas/panel-red.png" width="520" alt="Panel del dueño de la red GAIA">
 </p>
 
 ## El problema
@@ -28,6 +28,11 @@ Una sola cuenta (celular + PIN) que suma puntos en **todos** los negocios conect
 - **API para menús conectados**: el menú de un negocio (por ejemplo [Henju's](https://github.com/Diegonaba/henjus-caso))
   avisa cuando un pedido queda pagado o se anula, o cuando el cliente deja una reseña, cumple años o
   invita a un amigo.
+
+<p>
+  <img src="capturas/panel-red.png" width="780" alt="Panel del dueño de la red: resumen de puntos, gráfica semanal y negocios (datos de ejemplo)">
+  <img src="capturas/panel-negocios.png" width="780" alt="Panel del negocio: atender a un cliente en caja, sumar y canjear puntos (datos de ejemplo)">
+</p>
 
 ## Reglas que cuida el servidor
 
